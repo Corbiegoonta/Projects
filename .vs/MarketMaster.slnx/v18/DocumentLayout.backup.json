@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nickc\\Desktop\\Code\\Personal Projects\\C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22342DDC-3A25-0196-B395-F4114A098CB4}|MarketMaster.csproj|c:\\users\\nickc\\source\\repos\\marketmaster\\console.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22342DDC-3A25-0196-B395-F4114A098CB4}|MarketMaster.csproj|c:\\users\\nickc\\source\\repos\\marketmaster\\programs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Console.cs",
+              "DocumentMoniker": "C:\\Users\\nickc\\source\\repos\\MarketMaster\\Console.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\MarketMaster\\Console.cs",
+              "ToolTip": "C:\\Users\\nickc\\source\\repos\\MarketMaster\\Console.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\MarketMaster\\Console.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T22:12:30.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Programs.cs",
+              "DocumentMoniker": "C:\\Users\\nickc\\source\\repos\\MarketMaster\\Programs.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\MarketMaster\\Programs.cs",
+              "ToolTip": "C:\\Users\\nickc\\source\\repos\\MarketMaster\\Programs.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\MarketMaster\\Programs.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwF0AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:57:49.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
